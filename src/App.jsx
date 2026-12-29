@@ -14,6 +14,7 @@ import People from "./pages/People.jsx";
 import Publications from "./pages/Publications.jsx";
 import News from "./pages/News.jsx";
 import Events from "./pages/Events.jsx";
+import Gallery from "./pages/Gallery.jsx";
 import Careers from "./pages/Careers.jsx";
 import LoadingScreen from "./components/LoadingScreen";
 import Footer from './components/Footer.jsx';
@@ -49,6 +50,7 @@ function App() {
         <Route path="/publications" element={<Publications />} />
         <Route path="/news" element={<News />} />
         <Route path="/events" element={<Events />} />
+        <Route path="/events/gallery" element={<Gallery />} />
         <Route path="/events/medical-devices-implants-workshop-2026-03-18" element={<WorkshopNY />} />
         <Route path="/careers" element={<Careers />} />
       </Routes>

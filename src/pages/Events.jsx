@@ -3,6 +3,7 @@ import { motion } from "framer-motion"; // Import motion from framer-motion
 import { Link } from "react-router-dom"; // Import for NY Workshop page
 
 import "./Events.css";
+import EventsTabs from "../components/EventsTabs.jsx";
 import ScrollProgress from "../components/ScrollProgress.jsx";
 import { CalendarDays, Users, University, Clock3, MapPin, X} from "lucide-react";
 
@@ -140,6 +141,7 @@ const Events = () => {
             <ScrollProgress />
 
             <h1 className="events-title">Events</h1>
+            <EventsTabs />
 
             <div className="events-list">
                 {eventData.map((event, index) => (
