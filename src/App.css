@@ -3,7 +3,11 @@
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
-  margin-bottom: 100px;
+  margin-bottom: 100px;}
+
+.site-content {
+  width: 100%;
+  padding-bottom: 80px;
 }
 
 .logo {
@@ -13,7 +17,6 @@
   transition: filter 300ms;
 }
 
-
 /* Add this to your global CSS or App.css */
 main,
 .content-container,
@@ -21,6 +24,7 @@ main,
   padding-bottom: 80px;
   /* Adjust based on your footer height */
 }
+
 
 @keyframes logo-spin {
   from {
